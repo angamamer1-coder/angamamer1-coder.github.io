@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://angamamer1-coder.github.io/sitemap.xml

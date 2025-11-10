@@ -1,0 +1,192 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "db07459892b5c376de9427b4411a3890"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/myr",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/myr/index.html",
+        "type": "file",
+        "md5": "4ad5ba1334a1942b888ed7bc74e94683"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "1f9816e11b5cd61965cca2cfd22ee774"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "f8a7a2e3972f88bdd9e696590c1909e0"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "642f1d18a93e4a760825b081f5cb484b"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/download-29.jfif",
+        "type": "file",
+        "md5": "d24d90a2d792c9614fb6a3b0d34a4b36"
+    },
+    {
+        "path": "online-quran-teaching-websites-empowering-muslims-to-learn-the-holy-quran-anytime-anywhere",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-teaching-websites-empowering-muslims-to-learn-the-holy-quran-anytime-anywhere/index.html",
+        "type": "file",
+        "md5": "9a17ff4159d69d376a85f75441401874"
+    },
+    {
+        "path": "online-quran-teaching-websites-your-gateway-to-mastering-the-book-of-allah-from-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-teaching-websites-your-gateway-to-mastering-the-book-of-allah-from-home/index.html",
+        "type": "file",
+        "md5": "f526faf04dd0b97c7dd311ffddb26de7"
+    },
+    {
+        "path": "quran-reading-online-with-tajweed-a-complete-roadmap-for-accurate-and-beautiful-recitation",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-reading-online-with-tajweed-a-complete-roadmap-for-accurate-and-beautiful-recitation/index.html",
+        "type": "file",
+        "md5": "70e183e5214fd7711a95df068c0182d6"
+    },
+    {
+        "path": "quran-reading-online-with-tajweed-complete-guide-to-mastering-correct-recitation",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-reading-online-with-tajweed-complete-guide-to-mastering-correct-recitation/index.html",
+        "type": "file",
+        "md5": "e46a36704ca298c786753808417a8120"
+    },
+    {
+        "path": "quran-reading-online-with-tajweed-your-path-to-mastering-authentic-quran-recitation",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-reading-online-with-tajweed-your-path-to-mastering-authentic-quran-recitation/index.html",
+        "type": "file",
+        "md5": "64b3150958115ceafa3ee37a724e7a86"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "fffe579d286f1fe24e5e5d78b9b8f875"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "be6e221c9e79695cd8b510773e4e6c93"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "81495a49e6edf8d92f9e2380cb48ae57"
+    }
+]
